@@ -1,0 +1,356 @@
+{
+  "engine": "4.3",
+  "notes": [
+    "Das Spiel gibt es jetzt auch für den Mac, als eigenen Download auf glodhonere.com: von Apple geprüft, mit Gebäudedesigner und eigenem Update-Knopf, für Apple-Chip und Intel.",
+    "Auf dem Mac gilt Cmd statt Strg, etwa Cmd + Umschalt + L für das Einrichten der Leiste; im Gebäudedesigner löscht die Rückschritt-Taste das gewählte Teil.",
+    "Die Webseite glodhonere.com ist neu: ein gemaltes Begrüßungsbild, Schiefertafeln wie im Spiel, Knöpfe für Windows und Mac."
+  ],
+  "notes_en": [
+    "The game is now on the Mac too, as its own download on glodhonere.com: checked by Apple, with the building designer and its own update button, for Apple chip and Intel.",
+    "On the Mac Cmd stands for Ctrl, for example Cmd + Shift + L to set up the bar; in the building designer the delete key removes the chosen part.",
+    "The website glodhonere.com is new: a painted welcome picture, slate tablets as in the game, buttons for Windows and Mac."
+  ],
+  "parts": {
+    "deko-altar": {
+      "file": "deko-altar-f98fb1a0c8f2.pck",
+      "sha256": "f98fb1a0c8f2f68d2bef1805dd37e76eebfb18080bd9c191cf256741f24d01d1",
+      "size": 4581856
+    },
+    "deko-arbeitsstein-speermacher": {
+      "file": "deko-arbeitsstein-speermacher-674c5f70a4cb.pck",
+      "sha256": "674c5f70a4cb492f9e95c605da7bcc1e70a0df84e71a7ce78dfd510becbea12d",
+      "size": 9378816
+    },
+    "deko-bank": {
+      "file": "deko-bank-465dee58980b.pck",
+      "sha256": "465dee58980b54594aa4ad3497bb3e50afd1e2a6f4fd15d1f3a53dbc60f8866d",
+      "size": 5927008
+    },
+    "deko-fackel": {
+      "file": "deko-fackel-b0afb84e46ac.pck",
+      "sha256": "b0afb84e46ace69ea9211a957abc11bd60f5d9af24a44d47b199988303bf012a",
+      "size": 4655936
+    },
+    "deko-fischtrockengestell": {
+      "file": "deko-fischtrockengestell-b7816b2acb38.pck",
+      "sha256": "b7816b2acb38c26d2cf267ac84b59da776fba55450f7878acfce8bdeaa4e9f89",
+      "size": 8045888
+    },
+    "deko-geweih-jaeger": {
+      "file": "deko-geweih-jaeger-1354c9c247e6.pck",
+      "sha256": "1354c9c247e6f7b432af667f04824011b2ee90210f42ff9719a69c9a2232df09",
+      "size": 5663424
+    },
+    "deko-glutschale": {
+      "file": "deko-glutschale-ce7c70d095a4.pck",
+      "sha256": "ce7c70d095a45bd1aaa74f956a2196ae5b649011896fc5e0c2c8d390e138dda8",
+      "size": 6381952
+    },
+    "deko-hackklotz-holzfaeller": {
+      "file": "deko-hackklotz-holzfaeller-4013c8b0ff6c.pck",
+      "sha256": "4013c8b0ff6c10d2933f2a9756d2123cb6242cadd95b5c7f28cb12312d64e382",
+      "size": 5260736
+    },
+    "deko-hirtenstab": {
+      "file": "deko-hirtenstab-bd0e60bf46db.pck",
+      "sha256": "bd0e60bf46db0cfcaa1cefda254d159ec76c67c555d653cd8d8191ea6aa013f8",
+      "size": 4191232
+    },
+    "deko-holzstapel": {
+      "file": "deko-holzstapel-d813178a3b60.pck",
+      "sha256": "d813178a3b607e66c0eac1110a03c5eb58de2e64c3a0c535e026485fa699deb9",
+      "size": 4415520
+    },
+    "deko-koerbe": {
+      "file": "deko-koerbe-803a1d5e743c.pck",
+      "sha256": "803a1d5e743cfd32749a6d7f5185b68b680c489c47d232f661e4da5ca2e0255e",
+      "size": 3442816
+    },
+    "deko-kraeuter-sammlerin": {
+      "file": "deko-kraeuter-sammlerin-e7848d75e350.pck",
+      "sha256": "e7848d75e35082c978049022a72cd29c482677529cb026e16e9bb0fdad609ba3",
+      "size": 4349760
+    },
+    "deko-opferstein": {
+      "file": "deko-opferstein-9e55f495fab4.pck",
+      "sha256": "9e55f495fab40a43700cc0a35245802d0eb6bfda5d9e37ec2cc88864ce54d02e",
+      "size": 6562176
+    },
+    "deko-pechtopf": {
+      "file": "deko-pechtopf-2042c5dafad2.pck",
+      "sha256": "2042c5dafad2f3ba11d8fdcb082abc7012c1c1fd06e05ddf8408aa40a3771006",
+      "size": 4298176
+    },
+    "deko-reuse-fischer": {
+      "file": "deko-reuse-fischer-fcd0661cc9fd.pck",
+      "sha256": "fcd0661cc9fd1be46a0eb458429acd9844817b71cf441cf035198572cf08b815",
+      "size": 3133440
+    },
+    "deko-schaedelpfahl-auerochse": {
+      "file": "deko-schaedelpfahl-auerochse-178f20fed803.pck",
+      "sha256": "178f20fed80371b7a46e0081976a57fa1f289803080810deaaad33368373aa07",
+      "size": 7343584
+    },
+    "deko-schaedelpfahl-baer": {
+      "file": "deko-schaedelpfahl-baer-f2bd1a4efa1b.pck",
+      "sha256": "f2bd1a4efa1bf2d63d905aead4ff72b6be2742c5d47ce56fd974d072b2186860",
+      "size": 8305568
+    },
+    "deko-schamanenstab": {
+      "file": "deko-schamanenstab-a71bd4a38997.pck",
+      "sha256": "a71bd4a38997c6228e06029ceffe9b86b7ab8187d5c44c891e504789b7451c1b",
+      "size": 4398624
+    },
+    "deko-schaukelbaum": {
+      "file": "deko-schaukelbaum-b37a17b36520.pck",
+      "sha256": "b37a17b36520575583fdd4566518068ff7d0710ca75f1cb24fea8dd2da1f7f2e",
+      "size": 5934496
+    },
+    "deko-sitzklotz": {
+      "file": "deko-sitzklotz-9cb6fa693887.pck",
+      "sha256": "9cb6fa693887fab12ab01596cb6823c107d97d740501f40ca7c0704700fabc0f",
+      "size": 9207040
+    },
+    "deko-sitzstein": {
+      "file": "deko-sitzstein-83c3e5c832e3.pck",
+      "sha256": "83c3e5c832e31f577f5df77a4d6ad24f2f9cb9041056bd2905e89202ccb12423",
+      "size": 7313600
+    },
+    "deko-speerstaender": {
+      "file": "deko-speerstaender-c6be50586699.pck",
+      "sha256": "c6be50586699e882dfbab7909ca8f9bd35e124fc3cd0fc61259d9fd7f7a5e710",
+      "size": 9227488
+    },
+    "deko-strohfigur-speertraeger": {
+      "file": "deko-strohfigur-speertraeger-67cdfcf531bc.pck",
+      "sha256": "67cdfcf531bc79fc235487a81c7d50105ad9322567798f9e6a76ba60efcdb901",
+      "size": 5112448
+    },
+    "deko-tragegestell-laeufer": {
+      "file": "deko-tragegestell-laeufer-dd44696cd039.pck",
+      "sha256": "dd44696cd0395327aa64cb678f6a2346b56d7708522c027dd9acbb591a24957a",
+      "size": 6078688
+    },
+    "deko-trockengestell-fell": {
+      "file": "deko-trockengestell-fell-013705bb9233.pck",
+      "sha256": "013705bb9233c11ffb9b68e1cb640d777fffcef1669e096d2778920fb2dd807f",
+      "size": 5469344
+    },
+    "deko-trog-heu": {
+      "file": "deko-trog-heu-458fea05ed22.pck",
+      "sha256": "458fea05ed224099addef75dcb1d9827f4bd438e7760eb7e2943eb22e9981bc8",
+      "size": 5768576
+    },
+    "deko-trommel": {
+      "file": "deko-trommel-0f2fd1d59d32.pck",
+      "sha256": "0f2fd1d59d32c5f7f704a1931b2973047ec9bbab2bc79d3693a6875dbc92238a",
+      "size": 6106176
+    },
+    "deko-zerlegegestell": {
+      "file": "deko-zerlegegestell-c96d863fad10.pck",
+      "sha256": "c96d863fad105d987bdccff7fccd201034c6ec0bb1fe142254dadf75497d82eb",
+      "size": 6051040
+    },
+    "fels": {
+      "file": "fels-8626f248ca03.pck",
+      "sha256": "8626f248ca03d35059c403dbb3acb8f3f5dadae13fd74db79acfd23bf61afca9",
+      "size": 18391744
+    },
+    "feuerstelle": {
+      "file": "feuerstelle-dbb4894928b7.pck",
+      "sha256": "dbb4894928b739e68ee4821b898dcca44d228e754da08d987ec819afaaca7432",
+      "size": 19742592
+    },
+    "fisch": {
+      "file": "fisch-666630a93151.pck",
+      "sha256": "666630a9315184458a01a901ad797e8550f4b28c487336712db07ff790324f5c",
+      "size": 776192
+    },
+    "fischerhuette": {
+      "file": "fischerhuette-1f76d9826d1f.pck",
+      "sha256": "1f76d9826d1ffccf6c5111681c449ab5062d1ca974eb872c35c7e8ec90fdf090",
+      "size": 20826432
+    },
+    "forsthuette": {
+      "file": "forsthuette-029a2904ba15.pck",
+      "sha256": "029a2904ba15d1e23f3a070eecf76bd250e5680f8ae35e4d3ebf5f89c76e902f",
+      "size": 23889088
+    },
+    "frau": {
+      "file": "frau-64c51d8f6d23.pck",
+      "sha256": "64c51d8f6d234ba5dc33f77209855c7131658b9cd0dc9b6dd4b9902d7841395a",
+      "size": 3000736
+    },
+    "frauenhaus": {
+      "file": "frauenhaus-6df3aab4eeaf.pck",
+      "sha256": "6df3aab4eeafaf668c42a152b2a2ac84c675e670bd67ada227226591cbe82c15",
+      "size": 18976192
+    },
+    "fund-affenschaedel": {
+      "file": "fund-affenschaedel-5e67a57081f3.pck",
+      "sha256": "5e67a57081f3d4c55ca4598171ba5371909caba83904f9099e728ec5e45e8459",
+      "size": 9101472
+    },
+    "fund-alienstatue": {
+      "file": "fund-alienstatue-be3c8556be96.pck",
+      "sha256": "be3c8556be96a0094917dd79867c09ff6a82a25146a7086ccda6892cc8201dad",
+      "size": 9520320
+    },
+    "fund-ammonit": {
+      "file": "fund-ammonit-4ba55967225d.pck",
+      "sha256": "4ba55967225d18b30de70f960a7cbcb4b16e03598642bd927852dc1efa0a06a1",
+      "size": 12388224
+    },
+    "fund-anker": {
+      "file": "fund-anker-3d4e5d51ad7d.pck",
+      "sha256": "3d4e5d51ad7da1182fbc8533cd146287cf49ae0ed2f8c2e78bf6bcb2ef713897",
+      "size": 9329632
+    },
+    "fund-computer": {
+      "file": "fund-computer-66932dc14baa.pck",
+      "sha256": "66932dc14baa8697f5026ab7bf7681feb806ff9c4990d69552f8f92521b7ef76",
+      "size": 11949568
+    },
+    "fund-computermaus": {
+      "file": "fund-computermaus-a1d657ca874f.pck",
+      "sha256": "a1d657ca874f7fc1aa1bb73c2f596e766ef7fb950809bcc13fae7e41a8f52ba5",
+      "size": 10813248
+    },
+    "fund-diskette": {
+      "file": "fund-diskette-05fe8e056253.pck",
+      "sha256": "05fe8e056253809ad8cbf12681c70c191a08e844c11f9a5ce145278ce76d9006",
+      "size": 8368448
+    },
+    "fund-entertaste": {
+      "file": "fund-entertaste-50edeb232c06.pck",
+      "sha256": "50edeb232c06e7ac35dc1e79ab7cc22b29067e60bcf359286a6453a21181f3e0",
+      "size": 8079520
+    },
+    "fund-fussabdruck": {
+      "file": "fund-fussabdruck-7fac9df1fea4.pck",
+      "sha256": "7fac9df1fea420ed4ce3fca9ee5be5465884ae0468c224dcf722ceab83b4e666",
+      "size": 8757184
+    },
+    "fund-gabel": {
+      "file": "fund-gabel-df7b7556f92c.pck",
+      "sha256": "df7b7556f92cb851cec4b167455c2b934e80bee23afb6d8d13eb6c4d6cc50736",
+      "size": 8540192
+    },
+    "fund-kriegerstatue": {
+      "file": "fund-kriegerstatue-3c72139dc973.pck",
+      "sha256": "3c72139dc973f0eba11a1c0647ecb33f85e8ae0b758561b3fcb987a8b4bb07cd",
+      "size": 11507744
+    },
+    "fund-mauszeiger": {
+      "file": "fund-mauszeiger-c2c87b58eeac.pck",
+      "sha256": "c2c87b58eeace7c37c618474080a123ee831c52598305664278f05ce7f80493e",
+      "size": 9876576
+    },
+    "fund-monolith": {
+      "file": "fund-monolith-c89569270cab.pck",
+      "sha256": "c89569270cab6523f804df144c998ac406b9822d091b6a0138c5fb275ba1e10d",
+      "size": 11822336
+    },
+    "fund-rad": {
+      "file": "fund-rad-6a68c390e2ad.pck",
+      "sha256": "6a68c390e2ad8ca945f3f1985f4576355f2e6fcc1173f18edb83079fcb7320aa",
+      "size": 8742656
+    },
+    "fund-riesenbaum": {
+      "file": "fund-riesenbaum-2eb429d34899.pck",
+      "sha256": "2eb429d348993326110c58e54ac696312abc20a3517c92bf328e21f907ff6061",
+      "size": 14067776
+    },
+    "fund-sanduhr": {
+      "file": "fund-sanduhr-1ab9ea846807.pck",
+      "sha256": "1ab9ea8468076b52dbfdaf9c1080c41482ae2cb2649e4f3103b97086fd080314",
+      "size": 8063552
+    },
+    "fund-steinhand": {
+      "file": "fund-steinhand-c9d5bbb3dd75.pck",
+      "sha256": "c9d5bbb3dd759ec975731e266f50a0db0ca92e2d2bf971548742790431f33012",
+      "size": 10023776
+    },
+    "fund-steinkopf": {
+      "file": "fund-steinkopf-9e5befafbb3e.pck",
+      "sha256": "9e5befafbb3e756d68a1cc9ef62187430d00cc086f93af2bd2fb54c6c3529a8e",
+      "size": 12225536
+    },
+    "fund-stiefel": {
+      "file": "fund-stiefel-8bb00a339c77.pck",
+      "sha256": "8bb00a339c77891a11626e2f9413aae007107fd0e51c6794807e34a648ce6db5",
+      "size": 8906816
+    },
+    "fund-telefon": {
+      "file": "fund-telefon-4d2c12ff1dc3.pck",
+      "sha256": "4d2c12ff1dc33cb1b4462dc758796fc258b184782b6463520f58556b3b26ac56",
+      "size": 8513056
+    },
+    "fund-trex": {
+      "file": "fund-trex-ce929c9f2ebc.pck",
+      "sha256": "ce929c9f2ebcb3044282880978cf7eb3a2d139b26229bce4e4ba32066a8c4605",
+      "size": 11842368
+    },
+    "fund-triceratops": {
+      "file": "fund-triceratops-c67b1d691340.pck",
+      "sha256": "c67b1d6913409b7cd52c80eb16b57d68daa9c39778d22fd60b8a57e626f76f61",
+      "size": 9882208
+    },
+    "fund-ufo": {
+      "file": "fund-ufo-82734849b222.pck",
+      "sha256": "82734849b2221ab1a7434e20dd37634c71fae6cbeb7dbe65c54aa426b5a32090",
+      "size": 9944928
+    },
+    "haupthaus": {
+      "file": "haupthaus-367b374d25f5.pck",
+      "sha256": "367b374d25f5fe83137ca2e5575e60f98dd60c52f2928cfac1df2209d24bc634",
+      "size": 21446784
+    },
+    "hoehlenbaer": {
+      "file": "hoehlenbaer-a93f01379178.pck",
+      "sha256": "a93f013791780d08586c1b4985d1ba9a5ce122a2b62ed6de77889dfbd7031d3c",
+      "size": 3527264
+    },
+    "huette": {
+      "file": "huette-e2c8028c620b.pck",
+      "sha256": "e2c8028c620b67365370840beacd470f8b59d7db85a74c6d1b7f1e5d50570106",
+      "size": 22530144
+    },
+    "maennerhaus": {
+      "file": "maennerhaus-f327df3ea8b5.pck",
+      "sha256": "f327df3ea8b56f27e14051e878b7922d6a7438e83653766addf65b0d7664242d",
+      "size": 18976384
+    },
+    "neandertaler": {
+      "file": "neandertaler-1a09ce7e5626.pck",
+      "sha256": "1a09ce7e5626be666656cb0370b81793a113613228d58d936a7925f3e37e58ba",
+      "size": 4593952
+    },
+    "saebelzahntiger": {
+      "file": "saebelzahntiger-2588af42cdc8.pck",
+      "sha256": "2588af42cdc8a5999393dcd53bc7f6e267e895022772276f19d8b2e5e0ec6c5a",
+      "size": 3050656
+    },
+    "spiel": {
+      "file": "spiel-d00b58b5b234.pck",
+      "sha256": "d00b58b5b234c243b89fe47d8227f6ba1854861c1ec9c477f5888fc7ccdc894f",
+      "size": 32577728
+    },
+    "thron": {
+      "file": "thron-e0b8ad827319.pck",
+      "sha256": "e0b8ad8273199b79bdbae5c9e31ec2bf94363a76141b6bdd677de07054853f4f",
+      "size": 3971296
+    },
+    "ton": {
+      "file": "ton-6064d740e48b.pck",
+      "sha256": "6064d740e48bcc3614a089c4f673f6e6a7e77840c199c0156be2a9665164af84",
+      "size": 6639872
+    },
+    "wollnashorn": {
+      "file": "wollnashorn-9d6cae557e48.pck",
+      "sha256": "9d6cae557e480427a5f27efcc6e2235754c70389d86bf98e88882f7631021168",
+      "size": 3825504
+    }
+  },
+  "version": "0.218"
+}
